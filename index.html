@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Beaked — a horror mystery for iPhone and iPad</title>
+<meta name="description" content="The Beaked: a horror mystery game for iPhone and iPad.">
+<meta name="theme-color" content="#0d1110">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+<header>
+<a href="./"><img src="logo.png" width="936" height="276" alt="The Beaked"></a>
+<div class="langs" role="group" aria-label="Language"><button type="button" value="ru">Русский</button><button type="button" value="en">English</button></div>
+</header>
+<main>
+<section lang="ru">
+<h1>Хоррор-детектив в старом поместье</h1>
+<p>Детектив ищет четырёх пропавших. Он приходит в себя в чужой спальне и не помнит, как сюда попал. В кармане четыре фотографии. Три из них кто-то перечеркнул.</p>
+<p>Загадки, мало патронов, неподвижные камеры и картинка, как на первых приставках. Управление сделано под телефон, подходит и геймпад.</p>
+<p>Начало истории бесплатно. Остальное открывает одна покупка внутри игры. Рекламы и подписки нет.</p>
+<footer>
+<nav><a href="support.html">Поддержка</a><a href="privacy.html">Конфиденциальность</a></nav>
+<p>The Beaked. Разработчик: Nikita Moroz</p>
+</footer>
+</section>
+<section lang="en">
+<h1>A horror mystery in an old manor</h1>
+<p>A detective is looking for four missing people. He wakes up in a stranger’s bedroom and can’t remember how he got there. In his pocket are four photographs. Someone has crossed out three of them.</p>
+<p>Puzzles, scarce ammo, fixed cameras, and a picture straight from the first 3D consoles. The controls are made for touch, and a gamepad works too.</p>
+<p>The beginning of the story is free. A single in-app purchase opens the rest. There are no ads and no subscription.</p>
+<footer>
+<nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+<p>The Beaked. Developer: Nikita Moroz</p>
+</footer>
+</section>
+</main>
+</div>
+<script>(function(){var r=document.documentElement,k="beaked-lang",t={"ru": "The Beaked — хоррор-детектив для iPhone и iPad", "en": "The Beaked — a horror mystery for iPhone and iPad"};function set(l){r.dataset.lang=l;r.lang=l;document.title=t[l];document.querySelectorAll(".langs button").forEach(function(b){b.setAttribute("aria-pressed",String(b.value===l))})}
+var l=new URLSearchParams(location.search).get("lang");if(!t[l]){try{l=localStorage.getItem(k)}catch(e){}}if(!t[l])l=/^(ru|be|kk|ky)/i.test(navigator.language||"")?"ru":"en";r.classList.add("js");set(l);
+document.querySelectorAll(".langs button").forEach(function(b){b.addEventListener("click",function(){set(b.value);try{localStorage.setItem(k,b.value)}catch(e){}})})})();</script>
+</body>
+</html>

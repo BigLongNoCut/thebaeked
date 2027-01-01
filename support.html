@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Support — The Beaked</title>
+<meta name="description" content="Support for The Beaked: purchases, saves, contact.">
+<meta name="theme-color" content="#0d1110">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+<header>
+<a href="./"><img src="logo.png" width="936" height="276" alt="The Beaked"></a>
+<div class="langs" role="group" aria-label="Language"><button type="button" value="ru">Русский</button><button type="button" value="en">English</button></div>
+</header>
+<main>
+<section lang="ru">
+<h1>Поддержка</h1>
+<p>Напишите на <a href="mailto:allstarssup@mail.ru">allstarssup@mail.ru</a>. Если что-то сломалось, укажите модель телефона, версию iOS и место в игре. Скриншот поможет.</p>
+<h2>Купил, а игра не открылась</h2>
+<p>В главном меню нажмите «Полная версия», затем «Восстановить покупку». Нужен интернет и тот же Apple ID, с которого вы платили.</p>
+<h2>Новый телефон или игра установлена заново</h2>
+<p>Платить второй раз не надо. Установите игру и нажмите «Восстановить покупку» там же.</p>
+<h2>Покупка ждёт подтверждения</h2>
+<p>Так бывает, когда покупки одобряет родитель. Игра откроется сама, как только он согласится.</p>
+<h2>Как вернуть деньги</h2>
+<p>Деньги возвращает Apple: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. У нас доступа к платежам нет.</p>
+<h2>Где мои сохранения</h2>
+<p>Они лежат на устройстве. В игре три ячейки и отдельное автосохранение. Если удалить игру, сохранения удалятся.</p>
+<h2>Нельзя сохраниться</h2>
+<p>Пока рядом враг, игра не сохраняется. Оторвитесь от него и попробуйте снова.</p>
+<h2>Какие устройства подходят</h2>
+<p>iPhone и iPad с iOS 17 или новее.</p>
+<footer>
+<nav><a href="./">Об игре</a><a href="privacy.html">Конфиденциальность</a></nav>
+<p>The Beaked. Разработчик: Nikita Moroz</p>
+</footer>
+</section>
+<section lang="en">
+<h1>Support</h1>
+<p>Write to <a href="mailto:allstarssup@mail.ru">allstarssup@mail.ru</a>. If something is broken, tell us your device model, iOS version and where you are in the game. A screenshot helps.</p>
+<h2>I paid, but the game is still locked</h2>
+<p>In the main menu tap “Full version”, then “Restore purchase”. You need an internet connection and the same Apple Account you paid with.</p>
+<h2>New phone, or the game was reinstalled</h2>
+<p>You don’t have to pay again. Install the game and tap “Restore purchase” in the same place.</p>
+<h2>The purchase is waiting for approval</h2>
+<p>This happens when a parent approves purchases. The game unlocks by itself as soon as they agree.</p>
+<h2>How to get a refund</h2>
+<p>Refunds are handled by Apple: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. We have no access to payments.</p>
+<h2>Where are my saves</h2>
+<p>They are stored on your device. The game has three slots and a separate autosave. If you delete the game, the saves are deleted too.</p>
+<h2>I can’t save</h2>
+<p>The game doesn’t save while an enemy is close. Get away from it and try again.</p>
+<h2>Supported devices</h2>
+<p>iPhone and iPad with iOS 17 or later.</p>
+<footer>
+<nav><a href="./">About the game</a><a href="privacy.html">Privacy</a></nav>
+<p>The Beaked. Developer: Nikita Moroz</p>
+</footer>
+</section>
+</main>
+</div>
+<script>(function(){var r=document.documentElement,k="beaked-lang",t={"ru": "Поддержка — The Beaked", "en": "Support — The Beaked"};function set(l){r.dataset.lang=l;r.lang=l;document.title=t[l];document.querySelectorAll(".langs button").forEach(function(b){b.setAttribute("aria-pressed",String(b.value===l))})}
+var l=new URLSearchParams(location.search).get("lang");if(!t[l]){try{l=localStorage.getItem(k)}catch(e){}}if(!t[l])l=/^(ru|be|kk|ky)/i.test(navigator.language||"")?"ru":"en";r.classList.add("js");set(l);
+document.querySelectorAll(".langs button").forEach(function(b){b.addEventListener("click",function(){set(b.value);try{localStorage.setItem(k,b.value)}catch(e){}})})})();</script>
+</body>
+</html>
